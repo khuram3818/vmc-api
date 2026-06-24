@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: vmc-api
+    runtime: node
+    buildCommand: npm install && pip install yt-dlp
+    startCommand: node server.js
+    plan: free
